@@ -8,7 +8,7 @@
 #  Discord V14 Sunucu patlatma botu
 
 - Botu eğlencesine yaptım her yerinde "bjk", ":3" gibi şeyler ve anime kızları var
-- dediğim gibi eğlenccesine yaptım direk alıp kullanmak yerine trollüne yazdığım yerleri düzenleyin bennce (opsiynel ama şu anki hali çok tatlı oldu JIOSFDGJIHOJSFGH)
+- dediğim gibi eğlenccesine yaptım direk alıp kullanmak yerine trollüne yazdığım yerleri düzenleyin bennce (opsiynel ama şu anki hali çok tatlı oldu)
 # Içerik : 
 ```js
           { name: '+patlat', value: 'Sunucuyu patlatır.' },
